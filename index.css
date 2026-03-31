@@ -1,0 +1,385 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.7;
+    background: #fff !important;
+}
+h1,
+h2,
+h3,
+h4,
+h5{
+    line-height: 1.2;
+}
+h1{
+    font-size: 2.4rem;
+}
+h2{
+    font-size: 2rem;
+}
+h3{
+    font-size: 1.6rem;
+}
+h4{
+    font-size: 1.3rem;
+}
+img{
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}  
+.container{
+    width: 75%;
+    margin: 0 auto;
+ }
+.fiber{
+    font-style: italic;
+    font-size: 25px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+nav{
+    background: rgb(250, 244, 244);
+    width: 100vw !important;
+    height: 5rem;
+    position: fixed !important;
+    top: 0;
+    z-index: 11;
+    color: black;
+}
+.nav-link{
+    color: black !important;
+    font-size: 1rem;
+    align-items: center;
+    margin: 0 auto;
+}
+.nav-item{
+    position: relative;
+}
+.nav-link::after{
+    content: '';
+    width: 0;
+    height: 2px;
+    background: blue;
+    position: absolute;
+    bottom: 1px !important;
+    left: 0;
+    transition: 0.4s all linear;
+}
+.nav-link:hover::after{
+    width: 100%;
+}
+.classoff{
+    background: rgb(250, 244, 244) !important;  
+}
+.navbar-toggler:focus {
+    outline: none;
+    box-shadow: none;
+}
+.navbar-toggler{
+    outline: none;
+    border: none;
+}
+.btn-close:focus{
+    outline: none;
+    box-shadow: none;
+}
+.header{
+    margin: 0 auto;
+    margin-top: 4rem !important;
+    padding-top: 5rem;
+    background: rgb(250, 244, 244);
+    gap: 3rem !important;
+    padding-bottom: 5rem !important;
+}
+.images{
+    display: flex;
+    margin-top: 5rem;
+    align-items: center !important;
+    text-align: center;
+}
+.images p{
+    font-size: 11px;
+    margin-left: 8px !important;
+    margin-top: 20px;
+}
+header .header_left h1{
+    font-size: 35px;
+    font-weight: 500;
+    padding-right: 60px;
+    color: black;
+}
+.header_right{
+    margin-top: -1rem;
+}
+.button{
+    display: flex;
+    text-decoration: none;
+}
+.button a{
+    text-decoration: none;
+}
+.button li{
+    position: relative;
+    margin-top: 8px;
+}
+.button a::after{
+    content: '';
+    width: 0;
+    height: 2px;
+    background: blue;
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    transition: 0.4s all linear;
+}
+.button a:hover::after{
+    width: 100%;
+}
+.credit{
+    display: flex;
+    gap: 10px;
+}
+.credit-img{
+    display: flex;
+    gap: 10px;
+}
+.credit-img img{
+    width: 15px;
+    margin-top: 3px;
+}
+.credit p{
+    font-size: 13px;
+}
+.why-fibre h6{
+    cursor: pointer;
+    color: rgb(67, 72, 222);
+}
+.why-fibre h2{
+    width: 50vw;
+    font-weight: 700;
+    line-height: 1.3;
+}
+.the-three-section{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+    margin-top: 40px;
+}
+.the-three-section img{
+    width: 30px;
+    margin-bottom: 15px;
+}
+.diversify{
+    display: grid;
+    grid-template-columns: 40% 60%;
+    background: rgb(77, 19, 209);
+    border-radius: 5px;
+    margin: 0 auto;
+}
+.diversify h3{
+    font-size: 30px !important;
+}
+.diversify p{
+    font-size: 15px;
+}
+.diversify img{
+    width: 450px;
+    margin: 0 auto;
+}
+.sarah{
+    display: grid;
+    gap: 60px;
+    grid-template-columns: repeat(3, 1fr);
+}
+.sarah-main{
+    border: 1px solid gainsboro;
+    border-radius: 5px;
+}
+.sarah-2{
+    display: flex;
+    gap: 10px;
+}
+.sarah-main p{
+    margin-top: -10px;
+}
+.portfolio a{
+    text-decoration: none !important;
+}
+.portfolio {
+    border: 1px solid gainsboro;
+    border-radius: 5px;
+}
+.paragraph{
+    font-size: 13px;
+}
+footer{
+    background: rgb(250, 244, 244);
+}
+.footer{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+.footer-main{
+    display: grid;
+    grid-template-columns: 30% 70%;
+}
+.footer a{
+    text-decoration: none;
+    color: black;
+    font-weight: 400;
+}
+.footer h6{
+    font-weight: 600;
+}
+.footer li{
+    position: relative;
+}
+.footer a::after{
+    content: '';
+    width: 0;
+    height: 2px;
+    background: blue;
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    transition: 0.4s all linear;
+}
+.footer a:hover::after{
+    width: 50%;
+}
+.email{
+    padding-top: 100px;
+}
+.form-control:focus{
+    outline: none !important;
+    box-shadow: none;
+    border: none;
+    border: 1px solid gainsboro;
+}
+.span{
+    position: relative !important;
+}
+.span a{
+    text-decoration: none;
+}
+.span a::after{
+     content: '';
+    width: 0;
+    height: 2px;
+    background: blue;
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    transition: 0.4s all linear;
+}
+.span a:hover::after{
+    width: 100%;
+}
+.form-check-input:focus{
+    box-shadow: none;
+}
+.wrapper{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+.wrapper-2{
+    margin-top: 10rem !important;
+    background-color: blue !important;
+}
+.templates{
+    text-align: center;
+}
+.three-button{
+    padding-bottom: 50px;
+}
+.three-button button{
+    border-radius: 50%;
+    width: 10px !important;
+    padding: 0;
+    height: 10px !important;
+}
+.bg{
+    background: rgb(206, 204, 204);
+}
+.mem button{
+    background-color: blue !important;
+}
+.offcanvas-title a{
+    color: black !important;
+    text-decoration: none;
+}
+@media screen and (max-width: 1024px) {
+    .button{
+        flex-direction: column;
+    }    
+    .button a{
+        margin-left: -20px !important;
+    }
+    .button a:hover::after{
+        width: 30%;
+    }
+    .nav-link:hover::after{
+    width: 30%;
+    }
+    .images{
+        margin-top: 0;
+    }
+    .header{
+        padding-top: 0;
+    }
+    .credit{
+        flex-direction: column;
+    }
+    .why-fibre h2{
+        width: 70vw;
+    }
+    .the-three-section{
+        grid-template-columns: 1fr;
+        grid: 1rem;
+    }
+    .diversify{
+        grid-template-columns: 1fr;
+    }
+    .diversify-p{
+        margin: 0 auto !important;
+        justify-content: center;
+    }
+    .diversify img{
+        padding-left: 30px;
+        padding-right: 30pxh;
+    }
+    .sarah{
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+    .footer-main{
+        grid-template-columns: 1fr;
+    }
+    .footer{
+        grid-template-columns: 1fr;
+    }
+    .footer a:hover::after{
+        width: 25%;
+    }
+    .form-control{
+        width: 100% !important;
+    }
+    .wrapper{
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    .wrapper-2{
+        margin-top: 2rem !important;
+    }
+}
